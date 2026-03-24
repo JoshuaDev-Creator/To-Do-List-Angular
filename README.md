@@ -1,5 +1,5 @@
 # to-do-list
-The To-Do List Manager is a responsive and interactive task management web application.developed in 15hrs
+The To-Do List Manager is a responsive and interactive task management web application.
 
 I have updated all the files except nodemodules as its size is big you can use npi to install nodemodules and all the relevant packages need for this project
 Firebase is connected with my configuratons so you can use it dont ned for a change and you can add datas to my database as i made it open source
